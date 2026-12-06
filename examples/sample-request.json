@@ -1,0 +1,6834 @@
+{
+  "ship": {
+    "name": "海岚号 MS Hailan",
+    "decks": [
+      {
+        "id": "D2",
+        "name": "船员/服务甲板",
+        "level": 2
+      },
+      {
+        "id": "D3",
+        "name": "3层客舱",
+        "level": 3
+      },
+      {
+        "id": "D4",
+        "name": "4层客舱",
+        "level": 4
+      },
+      {
+        "id": "D5",
+        "name": "5层客舱",
+        "level": 5
+      },
+      {
+        "id": "D6",
+        "name": "6层客舱",
+        "level": 6
+      },
+      {
+        "id": "D7",
+        "name": "7层客舱",
+        "level": 7
+      },
+      {
+        "id": "D8",
+        "name": "8层客舱",
+        "level": 8
+      },
+      {
+        "id": "D9",
+        "name": "艇甲板·集合站",
+        "level": 9
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "SPINE-D2-0",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "船员/服务甲板走廊0"
+        },
+        {
+          "id": "SPINE-D2-1",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "船员/服务甲板走廊1"
+        },
+        {
+          "id": "SPINE-D2-2",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "船员/服务甲板走廊2"
+        },
+        {
+          "id": "SPINE-D2-3",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "船员/服务甲板走廊3"
+        },
+        {
+          "id": "SPINE-D2-4",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "船员/服务甲板走廊4"
+        },
+        {
+          "id": "SPINE-D2-5",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "船员/服务甲板走廊5"
+        },
+        {
+          "id": "SPINE-D2-6",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "船员/服务甲板走廊6"
+        },
+        {
+          "id": "SPINE-D2-7",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "船员/服务甲板走廊7"
+        },
+        {
+          "id": "SPINE-D2-8",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "船员/服务甲板走廊8"
+        },
+        {
+          "id": "SPINE-D2-9",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "船员/服务甲板走廊9"
+        },
+        {
+          "id": "SPINE-D2-10",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "船员/服务甲板走廊10"
+        },
+        {
+          "id": "SPINE-D2-11",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "船员/服务甲板走廊11"
+        },
+        {
+          "id": "SPINE-D2-12",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "船员/服务甲板走廊12"
+        },
+        {
+          "id": "SPINE-D2-13",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "船员/服务甲板走廊13"
+        },
+        {
+          "id": "SPINE-D2-14",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "船员/服务甲板走廊14"
+        },
+        {
+          "id": "SPINE-D2-15",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "船员/服务甲板走廊15"
+        },
+        {
+          "id": "SPINE-D2-16",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "船员/服务甲板走廊16"
+        },
+        {
+          "id": "SPINE-D2-17",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "船员/服务甲板走廊17"
+        },
+        {
+          "id": "SPINE-D2-18",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "船员/服务甲板走廊18"
+        },
+        {
+          "id": "SPINE-D2-19",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "船员/服务甲板走廊19"
+        },
+        {
+          "id": "SPINE-D2-20",
+          "deckId": "D2",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "船员/服务甲板走廊20"
+        },
+        {
+          "id": "SHAFT-CR1-D2",
+          "deckId": "D2",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SPINE-D3-0",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "3层客舱走廊0"
+        },
+        {
+          "id": "SPINE-D3-1",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "3层客舱走廊1"
+        },
+        {
+          "id": "SPINE-D3-2",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "3层客舱走廊2"
+        },
+        {
+          "id": "SPINE-D3-3",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "3层客舱走廊3"
+        },
+        {
+          "id": "SPINE-D3-4",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "3层客舱走廊4"
+        },
+        {
+          "id": "SPINE-D3-5",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "3层客舱走廊5"
+        },
+        {
+          "id": "SPINE-D3-6",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "3层客舱走廊6"
+        },
+        {
+          "id": "SPINE-D3-7",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "3层客舱走廊7"
+        },
+        {
+          "id": "SPINE-D3-8",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "3层客舱走廊8"
+        },
+        {
+          "id": "SPINE-D3-9",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "3层客舱走廊9"
+        },
+        {
+          "id": "SPINE-D3-10",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "3层客舱走廊10"
+        },
+        {
+          "id": "SPINE-D3-11",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "3层客舱走廊11"
+        },
+        {
+          "id": "SPINE-D3-12",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "3层客舱走廊12"
+        },
+        {
+          "id": "SPINE-D3-13",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "3层客舱走廊13"
+        },
+        {
+          "id": "SPINE-D3-14",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "3层客舱走廊14"
+        },
+        {
+          "id": "SPINE-D3-15",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "3层客舱走廊15"
+        },
+        {
+          "id": "SPINE-D3-16",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "3层客舱走廊16"
+        },
+        {
+          "id": "SPINE-D3-17",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "3层客舱走廊17"
+        },
+        {
+          "id": "SPINE-D3-18",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "3层客舱走廊18"
+        },
+        {
+          "id": "SPINE-D3-19",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "3层客舱走廊19"
+        },
+        {
+          "id": "SPINE-D3-20",
+          "deckId": "D3",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "3层客舱走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D3",
+          "deckId": "D3",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D3",
+          "deckId": "D3",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D3",
+          "deckId": "D3",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D3",
+          "deckId": "D3",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D3",
+          "deckId": "D3",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D3",
+          "deckId": "D3",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D3",
+          "deckId": "D3",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D3",
+          "deckId": "D3",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D3",
+          "deckId": "D3",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "SPINE-D4-0",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "4层客舱走廊0"
+        },
+        {
+          "id": "SPINE-D4-1",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "4层客舱走廊1"
+        },
+        {
+          "id": "SPINE-D4-2",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "4层客舱走廊2"
+        },
+        {
+          "id": "SPINE-D4-3",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "4层客舱走廊3"
+        },
+        {
+          "id": "SPINE-D4-4",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "4层客舱走廊4"
+        },
+        {
+          "id": "SPINE-D4-5",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "4层客舱走廊5"
+        },
+        {
+          "id": "SPINE-D4-6",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "4层客舱走廊6"
+        },
+        {
+          "id": "SPINE-D4-7",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "4层客舱走廊7"
+        },
+        {
+          "id": "SPINE-D4-8",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "4层客舱走廊8"
+        },
+        {
+          "id": "SPINE-D4-9",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "4层客舱走廊9"
+        },
+        {
+          "id": "SPINE-D4-10",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "4层客舱走廊10"
+        },
+        {
+          "id": "SPINE-D4-11",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "4层客舱走廊11"
+        },
+        {
+          "id": "SPINE-D4-12",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "4层客舱走廊12"
+        },
+        {
+          "id": "SPINE-D4-13",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "4层客舱走廊13"
+        },
+        {
+          "id": "SPINE-D4-14",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "4层客舱走廊14"
+        },
+        {
+          "id": "SPINE-D4-15",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "4层客舱走廊15"
+        },
+        {
+          "id": "SPINE-D4-16",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "4层客舱走廊16"
+        },
+        {
+          "id": "SPINE-D4-17",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "4层客舱走廊17"
+        },
+        {
+          "id": "SPINE-D4-18",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "4层客舱走廊18"
+        },
+        {
+          "id": "SPINE-D4-19",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "4层客舱走廊19"
+        },
+        {
+          "id": "SPINE-D4-20",
+          "deckId": "D4",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "4层客舱走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D4",
+          "deckId": "D4",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D4",
+          "deckId": "D4",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D4",
+          "deckId": "D4",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D4",
+          "deckId": "D4",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D4",
+          "deckId": "D4",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D4",
+          "deckId": "D4",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D4",
+          "deckId": "D4",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D4",
+          "deckId": "D4",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D4",
+          "deckId": "D4",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "SPINE-D5-0",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "5层客舱走廊0"
+        },
+        {
+          "id": "SPINE-D5-1",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "5层客舱走廊1"
+        },
+        {
+          "id": "SPINE-D5-2",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "5层客舱走廊2"
+        },
+        {
+          "id": "SPINE-D5-3",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "5层客舱走廊3"
+        },
+        {
+          "id": "SPINE-D5-4",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "5层客舱走廊4"
+        },
+        {
+          "id": "SPINE-D5-5",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "5层客舱走廊5"
+        },
+        {
+          "id": "SPINE-D5-6",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "5层客舱走廊6"
+        },
+        {
+          "id": "SPINE-D5-7",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "5层客舱走廊7"
+        },
+        {
+          "id": "SPINE-D5-8",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "5层客舱走廊8"
+        },
+        {
+          "id": "SPINE-D5-9",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "5层客舱走廊9"
+        },
+        {
+          "id": "SPINE-D5-10",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "5层客舱走廊10"
+        },
+        {
+          "id": "SPINE-D5-11",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "5层客舱走廊11"
+        },
+        {
+          "id": "SPINE-D5-12",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "5层客舱走廊12"
+        },
+        {
+          "id": "SPINE-D5-13",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "5层客舱走廊13"
+        },
+        {
+          "id": "SPINE-D5-14",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "5层客舱走廊14"
+        },
+        {
+          "id": "SPINE-D5-15",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "5层客舱走廊15"
+        },
+        {
+          "id": "SPINE-D5-16",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "5层客舱走廊16"
+        },
+        {
+          "id": "SPINE-D5-17",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "5层客舱走廊17"
+        },
+        {
+          "id": "SPINE-D5-18",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "5层客舱走廊18"
+        },
+        {
+          "id": "SPINE-D5-19",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "5层客舱走廊19"
+        },
+        {
+          "id": "SPINE-D5-20",
+          "deckId": "D5",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "5层客舱走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D5",
+          "deckId": "D5",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D5",
+          "deckId": "D5",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D5",
+          "deckId": "D5",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D5",
+          "deckId": "D5",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D5",
+          "deckId": "D5",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D5",
+          "deckId": "D5",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D5",
+          "deckId": "D5",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D5",
+          "deckId": "D5",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D5",
+          "deckId": "D5",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "SPINE-D6-0",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "6层客舱走廊0"
+        },
+        {
+          "id": "SPINE-D6-1",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "6层客舱走廊1"
+        },
+        {
+          "id": "SPINE-D6-2",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "6层客舱走廊2"
+        },
+        {
+          "id": "SPINE-D6-3",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "6层客舱走廊3"
+        },
+        {
+          "id": "SPINE-D6-4",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "6层客舱走廊4"
+        },
+        {
+          "id": "SPINE-D6-5",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "6层客舱走廊5"
+        },
+        {
+          "id": "SPINE-D6-6",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "6层客舱走廊6"
+        },
+        {
+          "id": "SPINE-D6-7",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "6层客舱走廊7"
+        },
+        {
+          "id": "SPINE-D6-8",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "6层客舱走廊8"
+        },
+        {
+          "id": "SPINE-D6-9",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "6层客舱走廊9"
+        },
+        {
+          "id": "SPINE-D6-10",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "6层客舱走廊10"
+        },
+        {
+          "id": "SPINE-D6-11",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "6层客舱走廊11"
+        },
+        {
+          "id": "SPINE-D6-12",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "6层客舱走廊12"
+        },
+        {
+          "id": "SPINE-D6-13",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "6层客舱走廊13"
+        },
+        {
+          "id": "SPINE-D6-14",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "6层客舱走廊14"
+        },
+        {
+          "id": "SPINE-D6-15",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "6层客舱走廊15"
+        },
+        {
+          "id": "SPINE-D6-16",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "6层客舱走廊16"
+        },
+        {
+          "id": "SPINE-D6-17",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "6层客舱走廊17"
+        },
+        {
+          "id": "SPINE-D6-18",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "6层客舱走廊18"
+        },
+        {
+          "id": "SPINE-D6-19",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "6层客舱走廊19"
+        },
+        {
+          "id": "SPINE-D6-20",
+          "deckId": "D6",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "6层客舱走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D6",
+          "deckId": "D6",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D6",
+          "deckId": "D6",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D6",
+          "deckId": "D6",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D6",
+          "deckId": "D6",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D6",
+          "deckId": "D6",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D6",
+          "deckId": "D6",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D6",
+          "deckId": "D6",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D6",
+          "deckId": "D6",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D6",
+          "deckId": "D6",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "SPINE-D7-0",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "7层客舱走廊0"
+        },
+        {
+          "id": "SPINE-D7-1",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "7层客舱走廊1"
+        },
+        {
+          "id": "SPINE-D7-2",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "7层客舱走廊2"
+        },
+        {
+          "id": "SPINE-D7-3",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "7层客舱走廊3"
+        },
+        {
+          "id": "SPINE-D7-4",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "7层客舱走廊4"
+        },
+        {
+          "id": "SPINE-D7-5",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "7层客舱走廊5"
+        },
+        {
+          "id": "SPINE-D7-6",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "7层客舱走廊6"
+        },
+        {
+          "id": "SPINE-D7-7",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "7层客舱走廊7"
+        },
+        {
+          "id": "SPINE-D7-8",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "7层客舱走廊8"
+        },
+        {
+          "id": "SPINE-D7-9",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "7层客舱走廊9"
+        },
+        {
+          "id": "SPINE-D7-10",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "7层客舱走廊10"
+        },
+        {
+          "id": "SPINE-D7-11",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "7层客舱走廊11"
+        },
+        {
+          "id": "SPINE-D7-12",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "7层客舱走廊12"
+        },
+        {
+          "id": "SPINE-D7-13",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "7层客舱走廊13"
+        },
+        {
+          "id": "SPINE-D7-14",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "7层客舱走廊14"
+        },
+        {
+          "id": "SPINE-D7-15",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "7层客舱走廊15"
+        },
+        {
+          "id": "SPINE-D7-16",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "7层客舱走廊16"
+        },
+        {
+          "id": "SPINE-D7-17",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "7层客舱走廊17"
+        },
+        {
+          "id": "SPINE-D7-18",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "7层客舱走廊18"
+        },
+        {
+          "id": "SPINE-D7-19",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "7层客舱走廊19"
+        },
+        {
+          "id": "SPINE-D7-20",
+          "deckId": "D7",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "7层客舱走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D7",
+          "deckId": "D7",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D7",
+          "deckId": "D7",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D7",
+          "deckId": "D7",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D7",
+          "deckId": "D7",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D7",
+          "deckId": "D7",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D7",
+          "deckId": "D7",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D7",
+          "deckId": "D7",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D7",
+          "deckId": "D7",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D7",
+          "deckId": "D7",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "SPINE-D8-0",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "8层客舱走廊0"
+        },
+        {
+          "id": "SPINE-D8-1",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "8层客舱走廊1"
+        },
+        {
+          "id": "SPINE-D8-2",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "8层客舱走廊2"
+        },
+        {
+          "id": "SPINE-D8-3",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "8层客舱走廊3"
+        },
+        {
+          "id": "SPINE-D8-4",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "8层客舱走廊4"
+        },
+        {
+          "id": "SPINE-D8-5",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "8层客舱走廊5"
+        },
+        {
+          "id": "SPINE-D8-6",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "8层客舱走廊6"
+        },
+        {
+          "id": "SPINE-D8-7",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "8层客舱走廊7"
+        },
+        {
+          "id": "SPINE-D8-8",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "8层客舱走廊8"
+        },
+        {
+          "id": "SPINE-D8-9",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "8层客舱走廊9"
+        },
+        {
+          "id": "SPINE-D8-10",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "8层客舱走廊10"
+        },
+        {
+          "id": "SPINE-D8-11",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "8层客舱走廊11"
+        },
+        {
+          "id": "SPINE-D8-12",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "8层客舱走廊12"
+        },
+        {
+          "id": "SPINE-D8-13",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "8层客舱走廊13"
+        },
+        {
+          "id": "SPINE-D8-14",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "8层客舱走廊14"
+        },
+        {
+          "id": "SPINE-D8-15",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "8层客舱走廊15"
+        },
+        {
+          "id": "SPINE-D8-16",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "8层客舱走廊16"
+        },
+        {
+          "id": "SPINE-D8-17",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "8层客舱走廊17"
+        },
+        {
+          "id": "SPINE-D8-18",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "8层客舱走廊18"
+        },
+        {
+          "id": "SPINE-D8-19",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "8层客舱走廊19"
+        },
+        {
+          "id": "SPINE-D8-20",
+          "deckId": "D8",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "8层客舱走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D8",
+          "deckId": "D8",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D8",
+          "deckId": "D8",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D8",
+          "deckId": "D8",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D8",
+          "deckId": "D8",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D8",
+          "deckId": "D8",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D8",
+          "deckId": "D8",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D8",
+          "deckId": "D8",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D8",
+          "deckId": "D8",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D8",
+          "deckId": "D8",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "SPINE-D9-0",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 0,
+          "y": 0,
+          "name": "艇甲板·集合站走廊0"
+        },
+        {
+          "id": "SPINE-D9-1",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 20,
+          "y": 0,
+          "name": "艇甲板·集合站走廊1"
+        },
+        {
+          "id": "SPINE-D9-2",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 40,
+          "y": 0,
+          "name": "艇甲板·集合站走廊2"
+        },
+        {
+          "id": "SPINE-D9-3",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 60,
+          "y": 0,
+          "name": "艇甲板·集合站走廊3"
+        },
+        {
+          "id": "SPINE-D9-4",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 80,
+          "y": 0,
+          "name": "艇甲板·集合站走廊4"
+        },
+        {
+          "id": "SPINE-D9-5",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 100,
+          "y": 0,
+          "name": "艇甲板·集合站走廊5"
+        },
+        {
+          "id": "SPINE-D9-6",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 120,
+          "y": 0,
+          "name": "艇甲板·集合站走廊6"
+        },
+        {
+          "id": "SPINE-D9-7",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 140,
+          "y": 0,
+          "name": "艇甲板·集合站走廊7"
+        },
+        {
+          "id": "SPINE-D9-8",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 160,
+          "y": 0,
+          "name": "艇甲板·集合站走廊8"
+        },
+        {
+          "id": "SPINE-D9-9",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 180,
+          "y": 0,
+          "name": "艇甲板·集合站走廊9"
+        },
+        {
+          "id": "SPINE-D9-10",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 200,
+          "y": 0,
+          "name": "艇甲板·集合站走廊10"
+        },
+        {
+          "id": "SPINE-D9-11",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 220,
+          "y": 0,
+          "name": "艇甲板·集合站走廊11"
+        },
+        {
+          "id": "SPINE-D9-12",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 240,
+          "y": 0,
+          "name": "艇甲板·集合站走廊12"
+        },
+        {
+          "id": "SPINE-D9-13",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 260,
+          "y": 0,
+          "name": "艇甲板·集合站走廊13"
+        },
+        {
+          "id": "SPINE-D9-14",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 280,
+          "y": 0,
+          "name": "艇甲板·集合站走廊14"
+        },
+        {
+          "id": "SPINE-D9-15",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 300,
+          "y": 0,
+          "name": "艇甲板·集合站走廊15"
+        },
+        {
+          "id": "SPINE-D9-16",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 320,
+          "y": 0,
+          "name": "艇甲板·集合站走廊16"
+        },
+        {
+          "id": "SPINE-D9-17",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 340,
+          "y": 0,
+          "name": "艇甲板·集合站走廊17"
+        },
+        {
+          "id": "SPINE-D9-18",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 360,
+          "y": 0,
+          "name": "艇甲板·集合站走廊18"
+        },
+        {
+          "id": "SPINE-D9-19",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 380,
+          "y": 0,
+          "name": "艇甲板·集合站走廊19"
+        },
+        {
+          "id": "SPINE-D9-20",
+          "deckId": "D9",
+          "kind": "corridor",
+          "x": 400,
+          "y": 0,
+          "name": "艇甲板·集合站走廊20"
+        },
+        {
+          "id": "SHAFT-EL1-D9",
+          "deckId": "D9",
+          "kind": "elevator",
+          "x": 40,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL1 电梯"
+        },
+        {
+          "id": "SHAFT-ST1-D9",
+          "deckId": "D9",
+          "kind": "stair",
+          "x": 20,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST1 楼梯"
+        },
+        {
+          "id": "SHAFT-EL2-D9",
+          "deckId": "D9",
+          "kind": "elevator",
+          "x": 160,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL2 电梯"
+        },
+        {
+          "id": "SHAFT-ST2-D9",
+          "deckId": "D9",
+          "kind": "stair",
+          "x": 120,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST2 楼梯"
+        },
+        {
+          "id": "SHAFT-CR1-D9",
+          "deckId": "D9",
+          "kind": "crew-stair",
+          "x": 200,
+          "y": 0,
+          "crewEmergency": true,
+          "name": "CR1 船员应急梯"
+        },
+        {
+          "id": "SHAFT-ST3-D9",
+          "deckId": "D9",
+          "kind": "stair",
+          "x": 240,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST3 楼梯"
+        },
+        {
+          "id": "SHAFT-EL3-D9",
+          "deckId": "D9",
+          "kind": "elevator",
+          "x": 280,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL3 电梯"
+        },
+        {
+          "id": "SHAFT-ST4-D9",
+          "deckId": "D9",
+          "kind": "stair",
+          "x": 380,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "ST4 楼梯"
+        },
+        {
+          "id": "SHAFT-EL4-D9",
+          "deckId": "D9",
+          "kind": "elevator",
+          "x": 360,
+          "y": 0,
+          "crewEmergency": false,
+          "name": "EL4 电梯"
+        },
+        {
+          "id": "CREW-CORR-A",
+          "deckId": "D2",
+          "kind": "crew-passage",
+          "x": 120,
+          "y": 34,
+          "crewEmergency": true,
+          "name": "船员应急通道A"
+        },
+        {
+          "id": "CREW-CORR-B",
+          "deckId": "D2",
+          "kind": "crew-passage",
+          "x": 280,
+          "y": 34,
+          "crewEmergency": true,
+          "name": "船员应急通道B"
+        },
+        {
+          "id": "MS-P1",
+          "deckId": "D9",
+          "kind": "muster",
+          "x": 40,
+          "y": -18,
+          "name": "左舷1号集合站（近1号电梯·无障碍平地登艇）"
+        },
+        {
+          "id": "MS-P2",
+          "deckId": "D9",
+          "kind": "muster",
+          "x": 160,
+          "y": -18,
+          "name": "左舷2号集合站（近2号电梯·无障碍平地登艇）"
+        },
+        {
+          "id": "MS-P3",
+          "deckId": "D9",
+          "kind": "muster",
+          "x": 280,
+          "y": -18,
+          "name": "左舷3号集合站（近3号电梯·无障碍平地登艇）"
+        },
+        {
+          "id": "MS-S1",
+          "deckId": "D9",
+          "kind": "muster",
+          "x": 80,
+          "y": 18,
+          "name": "右舷1号集合站（近1号楼梯）"
+        },
+        {
+          "id": "MS-S2",
+          "deckId": "D9",
+          "kind": "muster",
+          "x": 240,
+          "y": 18,
+          "name": "右舷2号集合站（近3号楼梯）"
+        },
+        {
+          "id": "MS-S3",
+          "deckId": "D9",
+          "kind": "muster",
+          "x": 360,
+          "y": 18,
+          "name": "右舷3号集合站（近4号电梯·无障碍平地登艇）"
+        },
+        {
+          "id": "EMB-LB-01",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 34,
+          "y": -28,
+          "name": "LB-01 登艇点"
+        },
+        {
+          "id": "EMB-LB-02",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 46,
+          "y": -28,
+          "name": "LB-02 登艇点"
+        },
+        {
+          "id": "EMB-RF-01",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 26,
+          "y": -40,
+          "name": "RF-01 筏登乘点"
+        },
+        {
+          "id": "EMB-RF-02",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 54,
+          "y": -40,
+          "name": "RF-02 筏登乘点"
+        },
+        {
+          "id": "EMB-LB-03",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 154,
+          "y": -28,
+          "name": "LB-03 登艇点"
+        },
+        {
+          "id": "EMB-LB-04",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 166,
+          "y": -28,
+          "name": "LB-04 登艇点"
+        },
+        {
+          "id": "EMB-RF-03",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 146,
+          "y": -40,
+          "name": "RF-03 筏登乘点"
+        },
+        {
+          "id": "EMB-RF-04",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 174,
+          "y": -40,
+          "name": "RF-04 筏登乘点"
+        },
+        {
+          "id": "EMB-LB-05",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 274,
+          "y": -28,
+          "name": "LB-05 登艇点"
+        },
+        {
+          "id": "EMB-LB-06",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 286,
+          "y": -28,
+          "name": "LB-06 登艇点"
+        },
+        {
+          "id": "EMB-RF-05",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 266,
+          "y": -40,
+          "name": "RF-05 筏登乘点"
+        },
+        {
+          "id": "EMB-RF-06",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 294,
+          "y": -40,
+          "name": "RF-06 筏登乘点"
+        },
+        {
+          "id": "EMB-LB-07",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 74,
+          "y": 28,
+          "name": "LB-07 登艇点"
+        },
+        {
+          "id": "EMB-LB-08",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 86,
+          "y": 28,
+          "name": "LB-08 登艇点"
+        },
+        {
+          "id": "EMB-RF-07",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 66,
+          "y": 40,
+          "name": "RF-07 筏登乘点"
+        },
+        {
+          "id": "EMB-RF-08",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 94,
+          "y": 40,
+          "name": "RF-08 筏登乘点"
+        },
+        {
+          "id": "EMB-LB-09",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 234,
+          "y": 28,
+          "name": "LB-09 登艇点"
+        },
+        {
+          "id": "EMB-LB-10",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 246,
+          "y": 28,
+          "name": "LB-10 登艇点"
+        },
+        {
+          "id": "EMB-RF-09",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 226,
+          "y": 40,
+          "name": "RF-09 筏登乘点"
+        },
+        {
+          "id": "EMB-RF-10",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 254,
+          "y": 40,
+          "name": "RF-10 筏登乘点"
+        },
+        {
+          "id": "EMB-LB-11",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 354,
+          "y": 28,
+          "name": "LB-11 登艇点"
+        },
+        {
+          "id": "EMB-LB-12",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 366,
+          "y": 28,
+          "name": "LB-12 登艇点"
+        },
+        {
+          "id": "EMB-RF-11",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 346,
+          "y": 40,
+          "name": "RF-11 筏登乘点"
+        },
+        {
+          "id": "EMB-RF-12",
+          "deckId": "D9",
+          "kind": "embarkation",
+          "x": 374,
+          "y": 40,
+          "name": "RF-12 筏登乘点"
+        },
+        {
+          "id": "DOOR-C-D3-001",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 260,
+          "y": -9,
+          "name": "舱房 301 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-002",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 297,
+          "y": 9,
+          "name": "舱房 302 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-003",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 334,
+          "y": -9,
+          "name": "舱房 303 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-004",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 371,
+          "y": 9,
+          "name": "舱房 304 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-005",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 24,
+          "y": -9,
+          "name": "舱房 305 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-006",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 61,
+          "y": 9,
+          "name": "舱房 306 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-007",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 98,
+          "y": -9,
+          "name": "舱房 307 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-008",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 135,
+          "y": 9,
+          "name": "舱房 308 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-009",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 172,
+          "y": -9,
+          "name": "舱房 309 舱门"
+        },
+        {
+          "id": "DOOR-C-D3-010",
+          "deckId": "D3",
+          "kind": "cabin-door",
+          "x": 209,
+          "y": 9,
+          "name": "舱房 310 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-001",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 260,
+          "y": -9,
+          "name": "舱房 401 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-002",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 297,
+          "y": 9,
+          "name": "舱房 402 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-003",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 334,
+          "y": -9,
+          "name": "舱房 403 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-004",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 371,
+          "y": 9,
+          "name": "舱房 404 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-005",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 24,
+          "y": -9,
+          "name": "舱房 405 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-006",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 61,
+          "y": 9,
+          "name": "舱房 406 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-007",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 98,
+          "y": -9,
+          "name": "舱房 407 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-008",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 135,
+          "y": 9,
+          "name": "舱房 408 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-009",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 172,
+          "y": -9,
+          "name": "舱房 409 舱门"
+        },
+        {
+          "id": "DOOR-C-D4-010",
+          "deckId": "D4",
+          "kind": "cabin-door",
+          "x": 209,
+          "y": 9,
+          "name": "舱房 410 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-001",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 260,
+          "y": -9,
+          "name": "舱房 501 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-002",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 297,
+          "y": 9,
+          "name": "舱房 502 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-003",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 334,
+          "y": -9,
+          "name": "舱房 503 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-004",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 371,
+          "y": 9,
+          "name": "舱房 504 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-005",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 24,
+          "y": -9,
+          "name": "舱房 505 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-006",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 61,
+          "y": 9,
+          "name": "舱房 506 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-007",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 98,
+          "y": -9,
+          "name": "舱房 507 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-008",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 135,
+          "y": 9,
+          "name": "舱房 508 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-009",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 172,
+          "y": -9,
+          "name": "舱房 509 舱门"
+        },
+        {
+          "id": "DOOR-C-D5-010",
+          "deckId": "D5",
+          "kind": "cabin-door",
+          "x": 209,
+          "y": 9,
+          "name": "舱房 510 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-001",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 260,
+          "y": -9,
+          "name": "舱房 601 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-002",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 297,
+          "y": 9,
+          "name": "舱房 602 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-003",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 334,
+          "y": -9,
+          "name": "舱房 603 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-004",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 371,
+          "y": 9,
+          "name": "舱房 604 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-005",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 24,
+          "y": -9,
+          "name": "舱房 605 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-006",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 61,
+          "y": 9,
+          "name": "舱房 606 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-007",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 98,
+          "y": -9,
+          "name": "舱房 607 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-008",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 135,
+          "y": 9,
+          "name": "舱房 608 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-009",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 172,
+          "y": -9,
+          "name": "舱房 609 舱门"
+        },
+        {
+          "id": "DOOR-C-D6-010",
+          "deckId": "D6",
+          "kind": "cabin-door",
+          "x": 209,
+          "y": 9,
+          "name": "舱房 610 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-001",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 260,
+          "y": -9,
+          "name": "舱房 701 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-002",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 297,
+          "y": 9,
+          "name": "舱房 702 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-003",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 334,
+          "y": -9,
+          "name": "舱房 703 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-004",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 371,
+          "y": 9,
+          "name": "舱房 704 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-005",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 24,
+          "y": -9,
+          "name": "舱房 705 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-006",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 61,
+          "y": 9,
+          "name": "舱房 706 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-007",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 98,
+          "y": -9,
+          "name": "舱房 707 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-008",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 135,
+          "y": 9,
+          "name": "舱房 708 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-009",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 172,
+          "y": -9,
+          "name": "舱房 709 舱门"
+        },
+        {
+          "id": "DOOR-C-D7-010",
+          "deckId": "D7",
+          "kind": "cabin-door",
+          "x": 209,
+          "y": 9,
+          "name": "舱房 710 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-001",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 260,
+          "y": -9,
+          "name": "舱房 801 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-002",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 297,
+          "y": 9,
+          "name": "舱房 802 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-003",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 334,
+          "y": -9,
+          "name": "舱房 803 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-004",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 371,
+          "y": 9,
+          "name": "舱房 804 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-005",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 24,
+          "y": -9,
+          "name": "舱房 805 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-006",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 61,
+          "y": 9,
+          "name": "舱房 806 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-007",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 98,
+          "y": -9,
+          "name": "舱房 807 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-008",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 135,
+          "y": 9,
+          "name": "舱房 808 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-009",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 172,
+          "y": -9,
+          "name": "舱房 809 舱门"
+        },
+        {
+          "id": "DOOR-C-D8-010",
+          "deckId": "D8",
+          "kind": "cabin-door",
+          "x": 209,
+          "y": 9,
+          "name": "舱房 810 舱门"
+        }
+      ],
+      "edges": [
+        {
+          "from": "SPINE-D2-0",
+          "to": "SPINE-D2-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-1",
+          "to": "SPINE-D2-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-2",
+          "to": "SPINE-D2-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-3",
+          "to": "SPINE-D2-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-4",
+          "to": "SPINE-D2-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-5",
+          "to": "SPINE-D2-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-6",
+          "to": "SPINE-D2-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-7",
+          "to": "SPINE-D2-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-8",
+          "to": "SPINE-D2-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-9",
+          "to": "SPINE-D2-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-10",
+          "to": "SPINE-D2-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-11",
+          "to": "SPINE-D2-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-12",
+          "to": "SPINE-D2-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-13",
+          "to": "SPINE-D2-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-14",
+          "to": "SPINE-D2-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-15",
+          "to": "SPINE-D2-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-16",
+          "to": "SPINE-D2-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-17",
+          "to": "SPINE-D2-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-18",
+          "to": "SPINE-D2-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D2-19",
+          "to": "SPINE-D2-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-CR1-D2",
+          "to": "SPINE-D2-10",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D3-0",
+          "to": "SPINE-D3-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-1",
+          "to": "SPINE-D3-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-2",
+          "to": "SPINE-D3-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-3",
+          "to": "SPINE-D3-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-4",
+          "to": "SPINE-D3-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-5",
+          "to": "SPINE-D3-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-6",
+          "to": "SPINE-D3-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-7",
+          "to": "SPINE-D3-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-8",
+          "to": "SPINE-D3-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-9",
+          "to": "SPINE-D3-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-10",
+          "to": "SPINE-D3-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-11",
+          "to": "SPINE-D3-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-12",
+          "to": "SPINE-D3-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-13",
+          "to": "SPINE-D3-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-14",
+          "to": "SPINE-D3-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-15",
+          "to": "SPINE-D3-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-16",
+          "to": "SPINE-D3-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-17",
+          "to": "SPINE-D3-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-18",
+          "to": "SPINE-D3-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D3-19",
+          "to": "SPINE-D3-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D3",
+          "to": "SPINE-D3-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D3",
+          "to": "SPINE-D3-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D3",
+          "to": "SPINE-D3-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D3",
+          "to": "SPINE-D3-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D3",
+          "to": "SPINE-D3-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D3",
+          "to": "SPINE-D3-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D3",
+          "to": "SPINE-D3-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D3",
+          "to": "SPINE-D3-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D3",
+          "to": "SPINE-D3-18",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D4-0",
+          "to": "SPINE-D4-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-1",
+          "to": "SPINE-D4-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-2",
+          "to": "SPINE-D4-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-3",
+          "to": "SPINE-D4-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-4",
+          "to": "SPINE-D4-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-5",
+          "to": "SPINE-D4-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-6",
+          "to": "SPINE-D4-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-7",
+          "to": "SPINE-D4-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-8",
+          "to": "SPINE-D4-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-9",
+          "to": "SPINE-D4-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-10",
+          "to": "SPINE-D4-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-11",
+          "to": "SPINE-D4-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-12",
+          "to": "SPINE-D4-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-13",
+          "to": "SPINE-D4-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-14",
+          "to": "SPINE-D4-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-15",
+          "to": "SPINE-D4-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-16",
+          "to": "SPINE-D4-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-17",
+          "to": "SPINE-D4-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-18",
+          "to": "SPINE-D4-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D4-19",
+          "to": "SPINE-D4-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D4",
+          "to": "SPINE-D4-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D4",
+          "to": "SPINE-D4-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D4",
+          "to": "SPINE-D4-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D4",
+          "to": "SPINE-D4-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D4",
+          "to": "SPINE-D4-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D4",
+          "to": "SPINE-D4-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D4",
+          "to": "SPINE-D4-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D4",
+          "to": "SPINE-D4-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D4",
+          "to": "SPINE-D4-18",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D5-0",
+          "to": "SPINE-D5-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-1",
+          "to": "SPINE-D5-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-2",
+          "to": "SPINE-D5-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-3",
+          "to": "SPINE-D5-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-4",
+          "to": "SPINE-D5-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-5",
+          "to": "SPINE-D5-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-6",
+          "to": "SPINE-D5-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-7",
+          "to": "SPINE-D5-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-8",
+          "to": "SPINE-D5-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-9",
+          "to": "SPINE-D5-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-10",
+          "to": "SPINE-D5-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-11",
+          "to": "SPINE-D5-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-12",
+          "to": "SPINE-D5-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-13",
+          "to": "SPINE-D5-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-14",
+          "to": "SPINE-D5-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-15",
+          "to": "SPINE-D5-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-16",
+          "to": "SPINE-D5-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-17",
+          "to": "SPINE-D5-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-18",
+          "to": "SPINE-D5-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D5-19",
+          "to": "SPINE-D5-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D5",
+          "to": "SPINE-D5-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D5",
+          "to": "SPINE-D5-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D5",
+          "to": "SPINE-D5-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D5",
+          "to": "SPINE-D5-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D5",
+          "to": "SPINE-D5-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D5",
+          "to": "SPINE-D5-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D5",
+          "to": "SPINE-D5-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D5",
+          "to": "SPINE-D5-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D5",
+          "to": "SPINE-D5-18",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D6-0",
+          "to": "SPINE-D6-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-1",
+          "to": "SPINE-D6-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-2",
+          "to": "SPINE-D6-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-3",
+          "to": "SPINE-D6-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-4",
+          "to": "SPINE-D6-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-5",
+          "to": "SPINE-D6-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-6",
+          "to": "SPINE-D6-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-7",
+          "to": "SPINE-D6-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-8",
+          "to": "SPINE-D6-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-9",
+          "to": "SPINE-D6-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-10",
+          "to": "SPINE-D6-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-11",
+          "to": "SPINE-D6-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-12",
+          "to": "SPINE-D6-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-13",
+          "to": "SPINE-D6-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-14",
+          "to": "SPINE-D6-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-15",
+          "to": "SPINE-D6-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-16",
+          "to": "SPINE-D6-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-17",
+          "to": "SPINE-D6-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-18",
+          "to": "SPINE-D6-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D6-19",
+          "to": "SPINE-D6-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D6",
+          "to": "SPINE-D6-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D6",
+          "to": "SPINE-D6-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D6",
+          "to": "SPINE-D6-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D6",
+          "to": "SPINE-D6-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D6",
+          "to": "SPINE-D6-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D6",
+          "to": "SPINE-D6-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D6",
+          "to": "SPINE-D6-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D6",
+          "to": "SPINE-D6-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D6",
+          "to": "SPINE-D6-18",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D7-0",
+          "to": "SPINE-D7-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-1",
+          "to": "SPINE-D7-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-2",
+          "to": "SPINE-D7-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-3",
+          "to": "SPINE-D7-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-4",
+          "to": "SPINE-D7-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-5",
+          "to": "SPINE-D7-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-6",
+          "to": "SPINE-D7-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-7",
+          "to": "SPINE-D7-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-8",
+          "to": "SPINE-D7-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-9",
+          "to": "SPINE-D7-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-10",
+          "to": "SPINE-D7-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-11",
+          "to": "SPINE-D7-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-12",
+          "to": "SPINE-D7-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-13",
+          "to": "SPINE-D7-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-14",
+          "to": "SPINE-D7-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-15",
+          "to": "SPINE-D7-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-16",
+          "to": "SPINE-D7-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-17",
+          "to": "SPINE-D7-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-18",
+          "to": "SPINE-D7-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D7-19",
+          "to": "SPINE-D7-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D7",
+          "to": "SPINE-D7-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D7",
+          "to": "SPINE-D7-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D7",
+          "to": "SPINE-D7-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D7",
+          "to": "SPINE-D7-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D7",
+          "to": "SPINE-D7-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D7",
+          "to": "SPINE-D7-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D7",
+          "to": "SPINE-D7-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D7",
+          "to": "SPINE-D7-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D7",
+          "to": "SPINE-D7-18",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D8-0",
+          "to": "SPINE-D8-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-1",
+          "to": "SPINE-D8-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-2",
+          "to": "SPINE-D8-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-3",
+          "to": "SPINE-D8-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-4",
+          "to": "SPINE-D8-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-5",
+          "to": "SPINE-D8-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-6",
+          "to": "SPINE-D8-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-7",
+          "to": "SPINE-D8-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-8",
+          "to": "SPINE-D8-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-9",
+          "to": "SPINE-D8-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-10",
+          "to": "SPINE-D8-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-11",
+          "to": "SPINE-D8-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-12",
+          "to": "SPINE-D8-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-13",
+          "to": "SPINE-D8-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-14",
+          "to": "SPINE-D8-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-15",
+          "to": "SPINE-D8-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-16",
+          "to": "SPINE-D8-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-17",
+          "to": "SPINE-D8-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-18",
+          "to": "SPINE-D8-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D8-19",
+          "to": "SPINE-D8-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D8",
+          "to": "SPINE-D8-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D8",
+          "to": "SPINE-D8-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D8",
+          "to": "SPINE-D8-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D8",
+          "to": "SPINE-D8-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D8",
+          "to": "SPINE-D8-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D8",
+          "to": "SPINE-D8-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D8",
+          "to": "SPINE-D8-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D8",
+          "to": "SPINE-D8-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D8",
+          "to": "SPINE-D8-18",
+          "length": 3
+        },
+        {
+          "from": "SPINE-D9-0",
+          "to": "SPINE-D9-1",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-1",
+          "to": "SPINE-D9-2",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-2",
+          "to": "SPINE-D9-3",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-3",
+          "to": "SPINE-D9-4",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-4",
+          "to": "SPINE-D9-5",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-5",
+          "to": "SPINE-D9-6",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-6",
+          "to": "SPINE-D9-7",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-7",
+          "to": "SPINE-D9-8",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-8",
+          "to": "SPINE-D9-9",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-9",
+          "to": "SPINE-D9-10",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-10",
+          "to": "SPINE-D9-11",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-11",
+          "to": "SPINE-D9-12",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-12",
+          "to": "SPINE-D9-13",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-13",
+          "to": "SPINE-D9-14",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-14",
+          "to": "SPINE-D9-15",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-15",
+          "to": "SPINE-D9-16",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-16",
+          "to": "SPINE-D9-17",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-17",
+          "to": "SPINE-D9-18",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-18",
+          "to": "SPINE-D9-19",
+          "length": 20
+        },
+        {
+          "from": "SPINE-D9-19",
+          "to": "SPINE-D9-20",
+          "length": 20
+        },
+        {
+          "from": "SHAFT-EL1-D9",
+          "to": "SPINE-D9-2",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST1-D9",
+          "to": "SPINE-D9-1",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL2-D9",
+          "to": "SPINE-D9-8",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST2-D9",
+          "to": "SPINE-D9-6",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D9",
+          "to": "SPINE-D9-10",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST3-D9",
+          "to": "SPINE-D9-12",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL3-D9",
+          "to": "SPINE-D9-14",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-ST4-D9",
+          "to": "SPINE-D9-19",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-EL4-D9",
+          "to": "SPINE-D9-18",
+          "length": 3
+        },
+        {
+          "from": "SHAFT-CR1-D2",
+          "to": "SHAFT-CR1-D3",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-EL1-D3",
+          "to": "SHAFT-EL1-D4",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST1-D3",
+          "to": "SHAFT-ST1-D4",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL2-D3",
+          "to": "SHAFT-EL2-D4",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST2-D3",
+          "to": "SHAFT-ST2-D4",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-CR1-D3",
+          "to": "SHAFT-CR1-D4",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-ST3-D3",
+          "to": "SHAFT-ST3-D4",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL3-D3",
+          "to": "SHAFT-EL3-D4",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST4-D3",
+          "to": "SHAFT-ST4-D4",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL4-D3",
+          "to": "SHAFT-EL4-D4",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-EL1-D4",
+          "to": "SHAFT-EL1-D5",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST1-D4",
+          "to": "SHAFT-ST1-D5",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL2-D4",
+          "to": "SHAFT-EL2-D5",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST2-D4",
+          "to": "SHAFT-ST2-D5",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-CR1-D4",
+          "to": "SHAFT-CR1-D5",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-ST3-D4",
+          "to": "SHAFT-ST3-D5",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL3-D4",
+          "to": "SHAFT-EL3-D5",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST4-D4",
+          "to": "SHAFT-ST4-D5",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL4-D4",
+          "to": "SHAFT-EL4-D5",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-EL1-D5",
+          "to": "SHAFT-EL1-D6",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST1-D5",
+          "to": "SHAFT-ST1-D6",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL2-D5",
+          "to": "SHAFT-EL2-D6",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST2-D5",
+          "to": "SHAFT-ST2-D6",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-CR1-D5",
+          "to": "SHAFT-CR1-D6",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-ST3-D5",
+          "to": "SHAFT-ST3-D6",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL3-D5",
+          "to": "SHAFT-EL3-D6",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST4-D5",
+          "to": "SHAFT-ST4-D6",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL4-D5",
+          "to": "SHAFT-EL4-D6",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-EL1-D6",
+          "to": "SHAFT-EL1-D7",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST1-D6",
+          "to": "SHAFT-ST1-D7",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL2-D6",
+          "to": "SHAFT-EL2-D7",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST2-D6",
+          "to": "SHAFT-ST2-D7",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-CR1-D6",
+          "to": "SHAFT-CR1-D7",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-ST3-D6",
+          "to": "SHAFT-ST3-D7",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL3-D6",
+          "to": "SHAFT-EL3-D7",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST4-D6",
+          "to": "SHAFT-ST4-D7",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL4-D6",
+          "to": "SHAFT-EL4-D7",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-EL1-D7",
+          "to": "SHAFT-EL1-D8",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST1-D7",
+          "to": "SHAFT-ST1-D8",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL2-D7",
+          "to": "SHAFT-EL2-D8",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST2-D7",
+          "to": "SHAFT-ST2-D8",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-CR1-D7",
+          "to": "SHAFT-CR1-D8",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-ST3-D7",
+          "to": "SHAFT-ST3-D8",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL3-D7",
+          "to": "SHAFT-EL3-D8",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST4-D7",
+          "to": "SHAFT-ST4-D8",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL4-D7",
+          "to": "SHAFT-EL4-D8",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-EL1-D8",
+          "to": "SHAFT-EL1-D9",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST1-D8",
+          "to": "SHAFT-ST1-D9",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL2-D8",
+          "to": "SHAFT-EL2-D9",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST2-D8",
+          "to": "SHAFT-ST2-D9",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-CR1-D8",
+          "to": "SHAFT-CR1-D9",
+          "length": 12,
+          "hasSteps": true,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-ST3-D8",
+          "to": "SHAFT-ST3-D9",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL3-D8",
+          "to": "SHAFT-EL3-D9",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "SHAFT-ST4-D8",
+          "to": "SHAFT-ST4-D9",
+          "length": 14,
+          "hasSteps": true
+        },
+        {
+          "from": "SHAFT-EL4-D8",
+          "to": "SHAFT-EL4-D9",
+          "length": 7,
+          "isElevator": true
+        },
+        {
+          "from": "CREW-CORR-A",
+          "to": "CREW-CORR-B",
+          "length": 160,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-CR1-D2",
+          "to": "CREW-CORR-A",
+          "length": 40,
+          "crewEmergency": true
+        },
+        {
+          "from": "SHAFT-CR1-D2",
+          "to": "CREW-CORR-B",
+          "length": 90,
+          "crewEmergency": true
+        },
+        {
+          "from": "MS-P1",
+          "to": "SPINE-D9-2",
+          "length": 12
+        },
+        {
+          "from": "MS-P1",
+          "to": "SHAFT-EL1-D9",
+          "length": 6
+        },
+        {
+          "from": "MS-P2",
+          "to": "SPINE-D9-8",
+          "length": 12
+        },
+        {
+          "from": "MS-P2",
+          "to": "SHAFT-EL2-D9",
+          "length": 6
+        },
+        {
+          "from": "MS-P3",
+          "to": "SPINE-D9-14",
+          "length": 12
+        },
+        {
+          "from": "MS-P3",
+          "to": "SHAFT-EL3-D9",
+          "length": 6
+        },
+        {
+          "from": "MS-S1",
+          "to": "SPINE-D9-4",
+          "length": 12
+        },
+        {
+          "from": "MS-S2",
+          "to": "SPINE-D9-12",
+          "length": 12
+        },
+        {
+          "from": "MS-S3",
+          "to": "SPINE-D9-18",
+          "length": 12
+        },
+        {
+          "from": "MS-S3",
+          "to": "SHAFT-EL4-D9",
+          "length": 6
+        },
+        {
+          "from": "MS-P1",
+          "to": "EMB-LB-01",
+          "length": 6
+        },
+        {
+          "from": "MS-P1",
+          "to": "EMB-LB-02",
+          "length": 6
+        },
+        {
+          "from": "MS-P1",
+          "to": "EMB-RF-01",
+          "length": 9
+        },
+        {
+          "from": "MS-P1",
+          "to": "EMB-RF-02",
+          "length": 9
+        },
+        {
+          "from": "MS-P2",
+          "to": "EMB-LB-03",
+          "length": 6
+        },
+        {
+          "from": "MS-P2",
+          "to": "EMB-LB-04",
+          "length": 6
+        },
+        {
+          "from": "MS-P2",
+          "to": "EMB-RF-03",
+          "length": 9
+        },
+        {
+          "from": "MS-P2",
+          "to": "EMB-RF-04",
+          "length": 9
+        },
+        {
+          "from": "MS-P3",
+          "to": "EMB-LB-05",
+          "length": 6
+        },
+        {
+          "from": "MS-P3",
+          "to": "EMB-LB-06",
+          "length": 6
+        },
+        {
+          "from": "MS-P3",
+          "to": "EMB-RF-05",
+          "length": 9
+        },
+        {
+          "from": "MS-P3",
+          "to": "EMB-RF-06",
+          "length": 9
+        },
+        {
+          "from": "MS-S1",
+          "to": "EMB-LB-07",
+          "length": 6
+        },
+        {
+          "from": "MS-S1",
+          "to": "EMB-LB-08",
+          "length": 6
+        },
+        {
+          "from": "MS-S1",
+          "to": "EMB-RF-07",
+          "length": 9
+        },
+        {
+          "from": "MS-S1",
+          "to": "EMB-RF-08",
+          "length": 9
+        },
+        {
+          "from": "MS-S2",
+          "to": "EMB-LB-09",
+          "length": 6
+        },
+        {
+          "from": "MS-S2",
+          "to": "EMB-LB-10",
+          "length": 6
+        },
+        {
+          "from": "MS-S2",
+          "to": "EMB-RF-09",
+          "length": 9
+        },
+        {
+          "from": "MS-S2",
+          "to": "EMB-RF-10",
+          "length": 9
+        },
+        {
+          "from": "MS-S3",
+          "to": "EMB-LB-11",
+          "length": 6
+        },
+        {
+          "from": "MS-S3",
+          "to": "EMB-LB-12",
+          "length": 6
+        },
+        {
+          "from": "MS-S3",
+          "to": "EMB-RF-11",
+          "length": 9
+        },
+        {
+          "from": "MS-S3",
+          "to": "EMB-RF-12",
+          "length": 9
+        },
+        {
+          "from": "DOOR-C-D3-001",
+          "to": "SPINE-D3-13",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-002",
+          "to": "SPINE-D3-15",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-003",
+          "to": "SPINE-D3-17",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-004",
+          "to": "SPINE-D3-19",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-005",
+          "to": "SPINE-D3-1",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-006",
+          "to": "SPINE-D3-3",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-007",
+          "to": "SPINE-D3-5",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-008",
+          "to": "SPINE-D3-7",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-009",
+          "to": "SPINE-D3-9",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D3-010",
+          "to": "SPINE-D3-10",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-001",
+          "to": "SPINE-D4-13",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-002",
+          "to": "SPINE-D4-15",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-003",
+          "to": "SPINE-D4-17",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-004",
+          "to": "SPINE-D4-19",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-005",
+          "to": "SPINE-D4-1",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-006",
+          "to": "SPINE-D4-3",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-007",
+          "to": "SPINE-D4-5",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-008",
+          "to": "SPINE-D4-7",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-009",
+          "to": "SPINE-D4-9",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D4-010",
+          "to": "SPINE-D4-10",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-001",
+          "to": "SPINE-D5-13",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-002",
+          "to": "SPINE-D5-15",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-003",
+          "to": "SPINE-D5-17",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-004",
+          "to": "SPINE-D5-19",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-005",
+          "to": "SPINE-D5-1",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-006",
+          "to": "SPINE-D5-3",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-007",
+          "to": "SPINE-D5-5",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-008",
+          "to": "SPINE-D5-7",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-009",
+          "to": "SPINE-D5-9",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D5-010",
+          "to": "SPINE-D5-10",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-001",
+          "to": "SPINE-D6-13",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-002",
+          "to": "SPINE-D6-15",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-003",
+          "to": "SPINE-D6-17",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-004",
+          "to": "SPINE-D6-19",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-005",
+          "to": "SPINE-D6-1",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-006",
+          "to": "SPINE-D6-3",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-007",
+          "to": "SPINE-D6-5",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-008",
+          "to": "SPINE-D6-7",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-009",
+          "to": "SPINE-D6-9",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D6-010",
+          "to": "SPINE-D6-10",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-001",
+          "to": "SPINE-D7-13",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-002",
+          "to": "SPINE-D7-15",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-003",
+          "to": "SPINE-D7-17",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-004",
+          "to": "SPINE-D7-19",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-005",
+          "to": "SPINE-D7-1",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-006",
+          "to": "SPINE-D7-3",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-007",
+          "to": "SPINE-D7-5",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-008",
+          "to": "SPINE-D7-7",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-009",
+          "to": "SPINE-D7-9",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D7-010",
+          "to": "SPINE-D7-10",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-001",
+          "to": "SPINE-D8-13",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-002",
+          "to": "SPINE-D8-15",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-003",
+          "to": "SPINE-D8-17",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-004",
+          "to": "SPINE-D8-19",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-005",
+          "to": "SPINE-D8-1",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-006",
+          "to": "SPINE-D8-3",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-007",
+          "to": "SPINE-D8-5",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-008",
+          "to": "SPINE-D8-7",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-009",
+          "to": "SPINE-D8-9",
+          "length": 6
+        },
+        {
+          "from": "DOOR-C-D8-010",
+          "to": "SPINE-D8-10",
+          "length": 6
+        }
+      ]
+    },
+    "stations": [
+      {
+        "id": "MS-P1",
+        "name": "左舷1号集合站（近1号电梯·无障碍平地登艇）",
+        "deckId": "D9",
+        "nodeId": "MS-P1",
+        "nearElevator": true,
+        "elevatorNodeIds": [
+          "SHAFT-EL1-D9"
+        ]
+      },
+      {
+        "id": "MS-P2",
+        "name": "左舷2号集合站（近2号电梯·无障碍平地登艇）",
+        "deckId": "D9",
+        "nodeId": "MS-P2",
+        "nearElevator": true,
+        "elevatorNodeIds": [
+          "SHAFT-EL2-D9"
+        ]
+      },
+      {
+        "id": "MS-P3",
+        "name": "左舷3号集合站（近3号电梯·无障碍平地登艇）",
+        "deckId": "D9",
+        "nodeId": "MS-P3",
+        "nearElevator": true,
+        "elevatorNodeIds": [
+          "SHAFT-EL3-D9"
+        ]
+      },
+      {
+        "id": "MS-S1",
+        "name": "右舷1号集合站（近1号楼梯）",
+        "deckId": "D9",
+        "nodeId": "MS-S1",
+        "nearElevator": false,
+        "elevatorNodeIds": []
+      },
+      {
+        "id": "MS-S2",
+        "name": "右舷2号集合站（近3号楼梯）",
+        "deckId": "D9",
+        "nodeId": "MS-S2",
+        "nearElevator": false,
+        "elevatorNodeIds": []
+      },
+      {
+        "id": "MS-S3",
+        "name": "右舷3号集合站（近4号电梯·无障碍平地登艇）",
+        "deckId": "D9",
+        "nodeId": "MS-S3",
+        "nearElevator": true,
+        "elevatorNodeIds": [
+          "SHAFT-EL4-D9"
+        ]
+      }
+    ],
+    "boats": [
+      {
+        "id": "LB-01",
+        "label": "MS-P1 救生艇 1",
+        "kind": "lifeboat",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 240,
+        "stationId": "MS-P1",
+        "embarkNodeId": "EMB-LB-01",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-02",
+        "label": "MS-P1 救生艇 2",
+        "kind": "lifeboat",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 220,
+        "stationId": "MS-P1",
+        "embarkNodeId": "EMB-LB-02",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-01",
+        "label": "MS-P1 救生筏 1",
+        "kind": "liferaft",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-P1",
+        "embarkNodeId": "EMB-RF-01",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-02",
+        "label": "MS-P1 救生筏 2",
+        "kind": "liferaft",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-P1",
+        "embarkNodeId": "EMB-RF-02",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-03",
+        "label": "MS-P2 救生艇 3",
+        "kind": "lifeboat",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 220,
+        "stationId": "MS-P2",
+        "embarkNodeId": "EMB-LB-03",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-04",
+        "label": "MS-P2 救生艇 4",
+        "kind": "lifeboat",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 200,
+        "stationId": "MS-P2",
+        "embarkNodeId": "EMB-LB-04",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-03",
+        "label": "MS-P2 救生筏 3",
+        "kind": "liferaft",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-P2",
+        "embarkNodeId": "EMB-RF-03",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-04",
+        "label": "MS-P2 救生筏 4",
+        "kind": "liferaft",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-P2",
+        "embarkNodeId": "EMB-RF-04",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-05",
+        "label": "MS-P3 救生艇 5",
+        "kind": "lifeboat",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 210,
+        "stationId": "MS-P3",
+        "embarkNodeId": "EMB-LB-05",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-06",
+        "label": "MS-P3 救生艇 6",
+        "kind": "lifeboat",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 220,
+        "stationId": "MS-P3",
+        "embarkNodeId": "EMB-LB-06",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-05",
+        "label": "MS-P3 救生筏 5",
+        "kind": "liferaft",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-P3",
+        "embarkNodeId": "EMB-RF-05",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-06",
+        "label": "MS-P3 救生筏 6",
+        "kind": "liferaft",
+        "side": "port",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-P3",
+        "embarkNodeId": "EMB-RF-06",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-07",
+        "label": "MS-S1 救生艇 7",
+        "kind": "lifeboat",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 220,
+        "stationId": "MS-S1",
+        "embarkNodeId": "EMB-LB-07",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "LB-08",
+        "label": "MS-S1 救生艇 8",
+        "kind": "lifeboat",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 210,
+        "stationId": "MS-S1",
+        "embarkNodeId": "EMB-LB-08",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "RF-07",
+        "label": "MS-S1 救生筏 7",
+        "kind": "liferaft",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-S1",
+        "embarkNodeId": "EMB-RF-07",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "RF-08",
+        "label": "MS-S1 救生筏 8",
+        "kind": "liferaft",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-S1",
+        "embarkNodeId": "EMB-RF-08",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "LB-09",
+        "label": "MS-S2 救生艇 9",
+        "kind": "lifeboat",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 200,
+        "stationId": "MS-S2",
+        "embarkNodeId": "EMB-LB-09",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "LB-10",
+        "label": "MS-S2 救生艇 10",
+        "kind": "lifeboat",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 220,
+        "stationId": "MS-S2",
+        "embarkNodeId": "EMB-LB-10",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "RF-09",
+        "label": "MS-S2 救生筏 9",
+        "kind": "liferaft",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-S2",
+        "embarkNodeId": "EMB-RF-09",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "RF-10",
+        "label": "MS-S2 救生筏 10",
+        "kind": "liferaft",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-S2",
+        "embarkNodeId": "EMB-RF-10",
+        "levelEmbarkation": false
+      },
+      {
+        "id": "LB-11",
+        "label": "MS-S3 救生艇 11",
+        "kind": "lifeboat",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 240,
+        "stationId": "MS-S3",
+        "embarkNodeId": "EMB-LB-11",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "LB-12",
+        "label": "MS-S3 救生艇 12",
+        "kind": "lifeboat",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 220,
+        "stationId": "MS-S3",
+        "embarkNodeId": "EMB-LB-12",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-11",
+        "label": "MS-S3 救生筏 11",
+        "kind": "liferaft",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-S3",
+        "embarkNodeId": "EMB-RF-11",
+        "levelEmbarkation": true
+      },
+      {
+        "id": "RF-12",
+        "label": "MS-S3 救生筏 12",
+        "kind": "liferaft",
+        "side": "starboard",
+        "deckId": "D9",
+        "capacity": 110,
+        "stationId": "MS-S3",
+        "embarkNodeId": "EMB-RF-12",
+        "levelEmbarkation": true
+      }
+    ],
+    "contingencyRaftScope": "all"
+  },
+  "manifest": {
+    "voyageId": "HL-20261207-V1",
+    "cabins": [
+      {
+        "id": "C-D3-001",
+        "number": "301",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-001",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D3-002",
+        "number": "302",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-002",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D3-003",
+        "number": "303",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-003",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D3-004",
+        "number": "304",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-004",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D3-005",
+        "number": "305",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-005",
+        "category": "inside"
+      },
+      {
+        "id": "C-D3-006",
+        "number": "306",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-006",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D3-007",
+        "number": "307",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-007",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D3-008",
+        "number": "308",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-008",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D3-009",
+        "number": "309",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-009",
+        "category": "inside"
+      },
+      {
+        "id": "C-D3-010",
+        "number": "310",
+        "deckId": "D3",
+        "nodeId": "DOOR-C-D3-010",
+        "category": "inside"
+      },
+      {
+        "id": "C-D4-001",
+        "number": "401",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-001",
+        "category": "family"
+      },
+      {
+        "id": "C-D4-002",
+        "number": "402",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-002",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D4-003",
+        "number": "403",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-003",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D4-004",
+        "number": "404",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-004",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D4-005",
+        "number": "405",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-005",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D4-006",
+        "number": "406",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-006",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D4-007",
+        "number": "407",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-007",
+        "category": "suite"
+      },
+      {
+        "id": "C-D4-008",
+        "number": "408",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-008",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D4-009",
+        "number": "409",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-009",
+        "category": "inside"
+      },
+      {
+        "id": "C-D4-010",
+        "number": "410",
+        "deckId": "D4",
+        "nodeId": "DOOR-C-D4-010",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D5-001",
+        "number": "501",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-001",
+        "category": "suite"
+      },
+      {
+        "id": "C-D5-002",
+        "number": "502",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-002",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D5-003",
+        "number": "503",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-003",
+        "category": "family"
+      },
+      {
+        "id": "C-D5-004",
+        "number": "504",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-004",
+        "category": "family"
+      },
+      {
+        "id": "C-D5-005",
+        "number": "505",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-005",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D5-006",
+        "number": "506",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-006",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D5-007",
+        "number": "507",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-007",
+        "category": "family"
+      },
+      {
+        "id": "C-D5-008",
+        "number": "508",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-008",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D5-009",
+        "number": "509",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-009",
+        "category": "inside"
+      },
+      {
+        "id": "C-D5-010",
+        "number": "510",
+        "deckId": "D5",
+        "nodeId": "DOOR-C-D5-010",
+        "category": "inside"
+      },
+      {
+        "id": "C-D6-001",
+        "number": "601",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-001",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D6-002",
+        "number": "602",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-002",
+        "category": "inside"
+      },
+      {
+        "id": "C-D6-003",
+        "number": "603",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-003",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D6-004",
+        "number": "604",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-004",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D6-005",
+        "number": "605",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-005",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D6-006",
+        "number": "606",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-006",
+        "category": "inside"
+      },
+      {
+        "id": "C-D6-007",
+        "number": "607",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-007",
+        "category": "family"
+      },
+      {
+        "id": "C-D6-008",
+        "number": "608",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-008",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D6-009",
+        "number": "609",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-009",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D6-010",
+        "number": "610",
+        "deckId": "D6",
+        "nodeId": "DOOR-C-D6-010",
+        "category": "inside"
+      },
+      {
+        "id": "C-D7-001",
+        "number": "701",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-001",
+        "category": "inside"
+      },
+      {
+        "id": "C-D7-002",
+        "number": "702",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-002",
+        "category": "suite"
+      },
+      {
+        "id": "C-D7-003",
+        "number": "703",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-003",
+        "category": "suite"
+      },
+      {
+        "id": "C-D7-004",
+        "number": "704",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-004",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D7-005",
+        "number": "705",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-005",
+        "category": "family"
+      },
+      {
+        "id": "C-D7-006",
+        "number": "706",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-006",
+        "category": "inside"
+      },
+      {
+        "id": "C-D7-007",
+        "number": "707",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-007",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D7-008",
+        "number": "708",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-008",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D7-009",
+        "number": "709",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-009",
+        "category": "suite"
+      },
+      {
+        "id": "C-D7-010",
+        "number": "710",
+        "deckId": "D7",
+        "nodeId": "DOOR-C-D7-010",
+        "category": "suite"
+      },
+      {
+        "id": "C-D8-001",
+        "number": "801",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-001",
+        "category": "inside"
+      },
+      {
+        "id": "C-D8-002",
+        "number": "802",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-002",
+        "category": "inside"
+      },
+      {
+        "id": "C-D8-003",
+        "number": "803",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-003",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D8-004",
+        "number": "804",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-004",
+        "category": "family"
+      },
+      {
+        "id": "C-D8-005",
+        "number": "805",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-005",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D8-006",
+        "number": "806",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-006",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D8-007",
+        "number": "807",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-007",
+        "category": "oceanview"
+      },
+      {
+        "id": "C-D8-008",
+        "number": "808",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-008",
+        "category": "balcony"
+      },
+      {
+        "id": "C-D8-009",
+        "number": "809",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-009",
+        "category": "suite"
+      },
+      {
+        "id": "C-D8-010",
+        "number": "810",
+        "deckId": "D8",
+        "nodeId": "DOOR-C-D8-010",
+        "category": "inside"
+      }
+    ],
+    "passengers": [
+      {
+        "id": "C-D3-001-P1-1",
+        "name": "何磊",
+        "cabinId": "C-D3-001",
+        "age": 53,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X48"
+      },
+      {
+        "id": "C-D3-001-P1-2",
+        "name": "李敏",
+        "cabinId": "C-D3-001",
+        "age": 32,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-001-P1-3",
+        "name": "赵敏",
+        "cabinId": "C-D3-001",
+        "age": 5,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-001-P1-4",
+        "name": "林明",
+        "cabinId": "C-D3-001",
+        "age": 5,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-002-P2-1",
+        "name": "杨洋",
+        "cabinId": "C-D3-002",
+        "age": 40,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-002-P2-2",
+        "name": "杨磊",
+        "cabinId": "C-D3-002",
+        "age": 42,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-003-P3-1",
+        "name": "何娜",
+        "cabinId": "C-D3-003",
+        "age": 37,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-46"
+      },
+      {
+        "id": "C-D3-003-P3-2",
+        "name": "陈军",
+        "cabinId": "C-D3-003",
+        "age": 57,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-004-P4-1",
+        "name": "周静",
+        "cabinId": "C-D3-004",
+        "age": 42,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X15"
+      },
+      {
+        "id": "C-D3-004-P4-2",
+        "name": "陈桂英",
+        "cabinId": "C-D3-004",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-004-P4-3",
+        "name": "马依诺",
+        "cabinId": "C-D3-004",
+        "age": 10,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-005-P5-1",
+        "name": "林建国",
+        "cabinId": "C-D3-005",
+        "age": 52,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-005-P5-2",
+        "name": "何敏",
+        "cabinId": "C-D3-005",
+        "age": 26,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-005-P5-3",
+        "name": "马霞",
+        "cabinId": "C-D3-005",
+        "age": 8,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-006-P6-1",
+        "name": "吴静",
+        "cabinId": "C-D3-006",
+        "age": 31,
+        "isChild": false,
+        "mobility": "reduced-mobility",
+        "companionGroupId": "CG-13"
+      },
+      {
+        "id": "C-D3-006-P6-2",
+        "name": "黄超",
+        "cabinId": "C-D3-006",
+        "age": 28,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-006-P6-3",
+        "name": "朱桂英",
+        "cabinId": "C-D3-006",
+        "age": 2,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-006-P6-4",
+        "name": "徐平",
+        "cabinId": "C-D3-006",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-007-P7-1",
+        "name": "高超",
+        "cabinId": "C-D3-007",
+        "age": 63,
+        "isChild": false,
+        "mobility": "reduced-mobility",
+        "familyId": "FAM-X42"
+      },
+      {
+        "id": "C-D3-007-P7-2",
+        "name": "杨刚",
+        "cabinId": "C-D3-007",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-008-P8-1",
+        "name": "杨一诺",
+        "cabinId": "C-D3-008",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-008-P8-2",
+        "name": "孙若曦",
+        "cabinId": "C-D3-008",
+        "age": 36,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-009-P9-1",
+        "name": "林磊",
+        "cabinId": "C-D3-009",
+        "age": 56,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-40"
+      },
+      {
+        "id": "C-D3-009-P9-2",
+        "name": "周刚",
+        "cabinId": "C-D3-009",
+        "age": 47,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-009-P9-3",
+        "name": "罗勇",
+        "cabinId": "C-D3-009",
+        "age": 10,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-009-P9-4",
+        "name": "马伟",
+        "cabinId": "C-D3-009",
+        "age": 2,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D3-010-P10-1",
+        "name": "马欣怡",
+        "cabinId": "C-D3-010",
+        "age": 22,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X09"
+      },
+      {
+        "id": "C-D3-010-P10-2",
+        "name": "孙浩然",
+        "cabinId": "C-D3-010",
+        "age": 25,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-001-P1-1",
+        "name": "高霞",
+        "cabinId": "C-D4-001",
+        "age": 67,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-002-P2-1",
+        "name": "高静",
+        "cabinId": "C-D4-002",
+        "age": 40,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-07"
+      },
+      {
+        "id": "C-D4-002-P2-2",
+        "name": "何超",
+        "cabinId": "C-D4-002",
+        "age": 39,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-002-P2-3",
+        "name": "孙静",
+        "cabinId": "C-D4-002",
+        "age": 3,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-002-P2-4",
+        "name": "罗娜",
+        "cabinId": "C-D4-002",
+        "age": 11,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-003-P3-1",
+        "name": "李刚",
+        "cabinId": "C-D4-003",
+        "age": 33,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X36"
+      },
+      {
+        "id": "C-D4-003-P3-2",
+        "name": "黄芳",
+        "cabinId": "C-D4-003",
+        "age": 39,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-003-P3-3",
+        "name": "高军",
+        "cabinId": "C-D4-003",
+        "age": 7,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-003-P3-4",
+        "name": "王芳",
+        "cabinId": "C-D4-003",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-004-P4-1",
+        "name": "罗刚",
+        "cabinId": "C-D4-004",
+        "age": 32,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-004-P4-2",
+        "name": "郭芳",
+        "cabinId": "C-D4-004",
+        "age": 31,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-004-P4-3",
+        "name": "何梓萱",
+        "cabinId": "C-D4-004",
+        "age": 11,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-005-P5-1",
+        "name": "罗磊",
+        "cabinId": "C-D4-005",
+        "age": 36,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-34"
+      },
+      {
+        "id": "C-D4-005-P5-2",
+        "name": "张子涵",
+        "cabinId": "C-D4-005",
+        "age": 50,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-005-P5-3",
+        "name": "胡明",
+        "cabinId": "C-D4-005",
+        "age": 6,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-006-P6-1",
+        "name": "周一诺",
+        "cabinId": "C-D4-006",
+        "age": 29,
+        "isChild": false,
+        "mobility": "reduced-mobility",
+        "familyId": "FAM-X03"
+      },
+      {
+        "id": "C-D4-006-P6-2",
+        "name": "郭洋",
+        "cabinId": "C-D4-006",
+        "age": 27,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-006-P6-3",
+        "name": "王平",
+        "cabinId": "C-D4-006",
+        "age": 11,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-007-P7-1",
+        "name": "黄敏",
+        "cabinId": "C-D4-007",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-007-P7-2",
+        "name": "林平",
+        "cabinId": "C-D4-007",
+        "age": 49,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-007-P7-3",
+        "name": "王雨泽",
+        "cabinId": "C-D4-007",
+        "age": 79,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-008-P8-1",
+        "name": "朱超",
+        "cabinId": "C-D4-008",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-49"
+      },
+      {
+        "id": "C-D4-008-P8-2",
+        "name": "胡明",
+        "cabinId": "C-D4-008",
+        "age": 42,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-008-P8-3",
+        "name": "周沐宸",
+        "cabinId": "C-D4-008",
+        "age": 2,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-009-P9-1",
+        "name": "赵依诺",
+        "cabinId": "C-D4-009",
+        "age": 40,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X30"
+      },
+      {
+        "id": "C-D4-009-P9-2",
+        "name": "何建国",
+        "cabinId": "C-D4-009",
+        "age": 29,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-009-P9-3",
+        "name": "马诗涵",
+        "cabinId": "C-D4-009",
+        "age": 10,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-010-P10-1",
+        "name": "林依诺",
+        "cabinId": "C-D4-010",
+        "age": 28,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-010-P10-2",
+        "name": "刘洋",
+        "cabinId": "C-D4-010",
+        "age": 49,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D4-010-P10-3",
+        "name": "黄洋",
+        "cabinId": "C-D4-010",
+        "age": 11,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-001-P1-1",
+        "name": "刘洋",
+        "cabinId": "C-D5-001",
+        "age": 55,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-28"
+      },
+      {
+        "id": "C-D5-001-P1-2",
+        "name": "郭一诺",
+        "cabinId": "C-D5-001",
+        "age": 46,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-001-P1-3",
+        "name": "周洋",
+        "cabinId": "C-D5-001",
+        "age": 68,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-002-P2-1",
+        "name": "马洋",
+        "cabinId": "C-D5-002",
+        "age": 50,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X45"
+      },
+      {
+        "id": "C-D5-002-P2-2",
+        "name": "朱涛",
+        "cabinId": "C-D5-002",
+        "age": 35,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-002-P2-3",
+        "name": "周杰",
+        "cabinId": "C-D5-002",
+        "age": 5,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-003-P3-1",
+        "name": "马浩然",
+        "cabinId": "C-D5-003",
+        "age": 41,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-003-P3-2",
+        "name": "陈艳",
+        "cabinId": "C-D5-003",
+        "age": 30,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-003-P3-3",
+        "name": "王超",
+        "cabinId": "C-D5-003",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-004-P4-1",
+        "name": "胡勇",
+        "cabinId": "C-D5-004",
+        "age": 61,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-43"
+      },
+      {
+        "id": "C-D5-004-P4-2",
+        "name": "孙洋",
+        "cabinId": "C-D5-004",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-005-P5-1",
+        "name": "胡静",
+        "cabinId": "C-D5-005",
+        "age": 21,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X24"
+      },
+      {
+        "id": "C-D5-006-P6-1",
+        "name": "何杰",
+        "cabinId": "C-D5-006",
+        "age": 40,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-006-P6-2",
+        "name": "郭艳",
+        "cabinId": "C-D5-006",
+        "age": 50,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-006-P6-3",
+        "name": "马洋",
+        "cabinId": "C-D5-006",
+        "age": 2,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-006-P6-4",
+        "name": "朱伟",
+        "cabinId": "C-D5-006",
+        "age": 7,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-007-P7-1",
+        "name": "黄霞",
+        "cabinId": "C-D5-007",
+        "age": 47,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-22"
+      },
+      {
+        "id": "C-D5-007-P7-2",
+        "name": "周桂英",
+        "cabinId": "C-D5-007",
+        "age": 51,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-007-P7-3",
+        "name": "孙明",
+        "cabinId": "C-D5-007",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-008-P8-1",
+        "name": "杨一诺",
+        "cabinId": "C-D5-008",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X39"
+      },
+      {
+        "id": "C-D5-009-P9-1",
+        "name": "王一诺",
+        "cabinId": "C-D5-009",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-009-P9-2",
+        "name": "徐涛",
+        "cabinId": "C-D5-009",
+        "age": 49,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-009-P9-3",
+        "name": "朱依诺",
+        "cabinId": "C-D5-009",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-009-P9-4",
+        "name": "林雨泽",
+        "cabinId": "C-D5-009",
+        "age": 6,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-010-P10-1",
+        "name": "陈刚",
+        "cabinId": "C-D5-010",
+        "age": 43,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-49"
+      },
+      {
+        "id": "C-D5-010-P10-2",
+        "name": "吴欣怡",
+        "cabinId": "C-D5-010",
+        "age": 33,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D5-010-P10-3",
+        "name": "朱娜",
+        "cabinId": "C-D5-010",
+        "age": 10,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-001-P1-1",
+        "name": "郭娜",
+        "cabinId": "C-D6-001",
+        "age": 51,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X18"
+      },
+      {
+        "id": "C-D6-001-P1-2",
+        "name": "刘依诺",
+        "cabinId": "C-D6-001",
+        "age": 35,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-001-P1-3",
+        "name": "朱杰",
+        "cabinId": "C-D6-001",
+        "age": 10,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-001-P1-4",
+        "name": "朱杰",
+        "cabinId": "C-D6-001",
+        "age": 2,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-002-P2-1",
+        "name": "郭娟",
+        "cabinId": "C-D6-002",
+        "age": 31,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-002-P2-2",
+        "name": "赵娜",
+        "cabinId": "C-D6-002",
+        "age": 44,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-002-P2-3",
+        "name": "郭建国",
+        "cabinId": "C-D6-002",
+        "age": 9,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-002-P2-4",
+        "name": "马子涵",
+        "cabinId": "C-D6-002",
+        "age": 7,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-003-P3-1",
+        "name": "高娜",
+        "cabinId": "C-D6-003",
+        "age": 36,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-16"
+      },
+      {
+        "id": "C-D6-004-P4-1",
+        "name": "朱杰",
+        "cabinId": "C-D6-004",
+        "age": 34,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X45"
+      },
+      {
+        "id": "C-D6-005-P5-1",
+        "name": "刘建国",
+        "cabinId": "C-D6-005",
+        "age": 31,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-005-P5-2",
+        "name": "孙娟",
+        "cabinId": "C-D6-005",
+        "age": 28,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-006-P6-1",
+        "name": "孙明",
+        "cabinId": "C-D6-006",
+        "age": 38,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-43"
+      },
+      {
+        "id": "C-D6-006-P6-2",
+        "name": "林依诺",
+        "cabinId": "C-D6-006",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-006-P6-3",
+        "name": "黄军",
+        "cabinId": "C-D6-006",
+        "age": 8,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-007-P7-1",
+        "name": "刘若曦",
+        "cabinId": "C-D6-007",
+        "age": 55,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X12"
+      },
+      {
+        "id": "C-D6-007-P7-2",
+        "name": "高雨泽",
+        "cabinId": "C-D6-007",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-008-P8-1",
+        "name": "赵磊",
+        "cabinId": "C-D6-008",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-008-P8-2",
+        "name": "李静",
+        "cabinId": "C-D6-008",
+        "age": 31,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-008-P8-3",
+        "name": "胡洋",
+        "cabinId": "C-D6-008",
+        "age": 5,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-009-P9-1",
+        "name": "张沐宸",
+        "cabinId": "C-D6-009",
+        "age": 49,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-10"
+      },
+      {
+        "id": "C-D6-009-P9-2",
+        "name": "孙沐宸",
+        "cabinId": "C-D6-009",
+        "age": 41,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-009-P9-3",
+        "name": "周娟",
+        "cabinId": "C-D6-009",
+        "age": 11,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D6-010-P10-1",
+        "name": "陈依诺",
+        "cabinId": "C-D6-010",
+        "age": 63,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X39"
+      },
+      {
+        "id": "C-D6-010-P10-2",
+        "name": "胡伟",
+        "cabinId": "C-D6-010",
+        "age": 23,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-001-P1-1",
+        "name": "郭军",
+        "cabinId": "C-D7-001",
+        "age": 55,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-001-P1-2",
+        "name": "罗霞",
+        "cabinId": "C-D7-001",
+        "age": 20,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-002-P2-1",
+        "name": "徐敏",
+        "cabinId": "C-D7-002",
+        "age": 39,
+        "isChild": false,
+        "mobility": "wheelchair",
+        "companionGroupId": "CG-37"
+      },
+      {
+        "id": "C-D7-002-P2-2",
+        "name": "周刚",
+        "cabinId": "C-D7-002",
+        "age": 63,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-003-P3-1",
+        "name": "孙依诺",
+        "cabinId": "C-D7-003",
+        "age": 44,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X06"
+      },
+      {
+        "id": "C-D7-003-P3-2",
+        "name": "李浩然",
+        "cabinId": "C-D7-003",
+        "age": 44,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-003-P3-3",
+        "name": "罗静",
+        "cabinId": "C-D7-003",
+        "age": 11,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-004-P4-1",
+        "name": "林一诺",
+        "cabinId": "C-D7-004",
+        "age": 54,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-004-P4-2",
+        "name": "周娜",
+        "cabinId": "C-D7-004",
+        "age": 47,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-004-P4-3",
+        "name": "高诗涵",
+        "cabinId": "C-D7-004",
+        "age": 79,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-005-P5-1",
+        "name": "陈涛",
+        "cabinId": "C-D7-005",
+        "age": 53,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-04"
+      },
+      {
+        "id": "C-D7-005-P5-2",
+        "name": "张敏",
+        "cabinId": "C-D7-005",
+        "age": 60,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-006-P6-1",
+        "name": "刘勇",
+        "cabinId": "C-D7-006",
+        "age": 50,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X33"
+      },
+      {
+        "id": "C-D7-006-P6-2",
+        "name": "郭静",
+        "cabinId": "C-D7-006",
+        "age": 57,
+        "isChild": false,
+        "mobility": "reduced-mobility"
+      },
+      {
+        "id": "C-D7-007-P7-1",
+        "name": "何敏",
+        "cabinId": "C-D7-007",
+        "age": 53,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-007-P7-2",
+        "name": "马勇",
+        "cabinId": "C-D7-007",
+        "age": 53,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-008-P8-1",
+        "name": "何浩然",
+        "cabinId": "C-D7-008",
+        "age": 25,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-31"
+      },
+      {
+        "id": "C-D7-009-P9-1",
+        "name": "陈桂英",
+        "cabinId": "C-D7-009",
+        "age": 56,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X48"
+      },
+      {
+        "id": "C-D7-009-P9-2",
+        "name": "黄刚",
+        "cabinId": "C-D7-009",
+        "age": 32,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-009-P9-3",
+        "name": "赵勇",
+        "cabinId": "C-D7-009",
+        "age": 7,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-009-P9-4",
+        "name": "郭勇",
+        "cabinId": "C-D7-009",
+        "age": 9,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-010-P10-1",
+        "name": "郭军",
+        "cabinId": "C-D7-010",
+        "age": 39,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-010-P10-2",
+        "name": "罗涛",
+        "cabinId": "C-D7-010",
+        "age": 48,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-010-P10-3",
+        "name": "罗伟",
+        "cabinId": "C-D7-010",
+        "age": 6,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D7-010-P10-4",
+        "name": "黄平",
+        "cabinId": "C-D7-010",
+        "age": 7,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-001-P1-1",
+        "name": "林超",
+        "cabinId": "C-D8-001",
+        "age": 69,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-46"
+      },
+      {
+        "id": "C-D8-001-P1-2",
+        "name": "周诗涵",
+        "cabinId": "C-D8-001",
+        "age": 44,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-001-P1-3",
+        "name": "张娟",
+        "cabinId": "C-D8-001",
+        "age": 72,
+        "isChild": false,
+        "mobility": "reduced-mobility"
+      },
+      {
+        "id": "C-D8-002-P2-1",
+        "name": "刘建国",
+        "cabinId": "C-D8-002",
+        "age": 56,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X27"
+      },
+      {
+        "id": "C-D8-002-P2-2",
+        "name": "罗军",
+        "cabinId": "C-D8-002",
+        "age": 27,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-003-P3-1",
+        "name": "赵霞",
+        "cabinId": "C-D8-003",
+        "age": 50,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-003-P3-2",
+        "name": "马洋",
+        "cabinId": "C-D8-003",
+        "age": 40,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-004-P4-1",
+        "name": "林依诺",
+        "cabinId": "C-D8-004",
+        "age": 69,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-25"
+      },
+      {
+        "id": "C-D8-004-P4-2",
+        "name": "高芳",
+        "cabinId": "C-D8-004",
+        "age": 44,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-004-P4-3",
+        "name": "杨磊",
+        "cabinId": "C-D8-004",
+        "age": 74,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-005-P5-1",
+        "name": "朱一诺",
+        "cabinId": "C-D8-005",
+        "age": 45,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X42"
+      },
+      {
+        "id": "C-D8-005-P5-2",
+        "name": "吴建国",
+        "cabinId": "C-D8-005",
+        "age": 54,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-005-P5-3",
+        "name": "陈敏",
+        "cabinId": "C-D8-005",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-005-P5-4",
+        "name": "黄建国",
+        "cabinId": "C-D8-005",
+        "age": 5,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-006-P6-1",
+        "name": "林芳",
+        "cabinId": "C-D8-006",
+        "age": 46,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-006-P6-2",
+        "name": "朱杰",
+        "cabinId": "C-D8-006",
+        "age": 63,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-007-P7-1",
+        "name": "刘浩然",
+        "cabinId": "C-D8-007",
+        "age": 47,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-40"
+      },
+      {
+        "id": "C-D8-007-P7-2",
+        "name": "黄子涵",
+        "cabinId": "C-D8-007",
+        "age": 43,
+        "isChild": false,
+        "mobility": "reduced-mobility"
+      },
+      {
+        "id": "C-D8-007-P7-3",
+        "name": "赵伟",
+        "cabinId": "C-D8-007",
+        "age": 2,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-008-P8-1",
+        "name": "王霞",
+        "cabinId": "C-D8-008",
+        "age": 42,
+        "isChild": false,
+        "mobility": "none",
+        "familyId": "FAM-X21"
+      },
+      {
+        "id": "C-D8-008-P8-2",
+        "name": "朱敏",
+        "cabinId": "C-D8-008",
+        "age": 26,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-008-P8-3",
+        "name": "张子涵",
+        "cabinId": "C-D8-008",
+        "age": 4,
+        "isChild": true,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-009-P9-1",
+        "name": "王欣怡",
+        "cabinId": "C-D8-009",
+        "age": 57,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-009-P9-2",
+        "name": "张一诺",
+        "cabinId": "C-D8-009",
+        "age": 31,
+        "isChild": false,
+        "mobility": "none"
+      },
+      {
+        "id": "C-D8-010-P10-1",
+        "name": "罗明",
+        "cabinId": "C-D8-010",
+        "age": 27,
+        "isChild": false,
+        "mobility": "none",
+        "companionGroupId": "CG-19"
+      },
+      {
+        "id": "C-D8-010-P10-2",
+        "name": "罗军",
+        "cabinId": "C-D8-010",
+        "age": 52,
+        "isChild": false,
+        "mobility": "none"
+      }
+    ],
+    "companionRelations": [
+      {
+        "passengerA": "C-D6-005-P5-1",
+        "passengerB": "C-D7-007-P7-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D3-002-P2-1",
+        "passengerB": "C-D4-004-P4-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D5-009-P9-1",
+        "passengerB": "C-D7-001-P1-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D8-006-P6-1",
+        "passengerB": "C-D3-008-P8-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D5-003-P3-1",
+        "passengerB": "C-D6-005-P5-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D7-010-P10-1",
+        "passengerB": "C-D3-002-P2-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D4-007-P7-1",
+        "passengerB": "C-D5-009-P9-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D7-004-P4-1",
+        "passengerB": "C-D8-006-P6-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D4-001-P1-1",
+        "passengerB": "C-D5-003-P3-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D6-008-P8-1",
+        "passengerB": "C-D7-010-P10-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D3-005-P5-1",
+        "passengerB": "C-D4-007-P7-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D6-002-P2-1",
+        "passengerB": "C-D7-004-P4-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D8-009-P9-1",
+        "passengerB": "C-D4-001-P1-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D5-006-P6-1",
+        "passengerB": "C-D6-008-P8-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D8-003-P3-1",
+        "passengerB": "C-D3-005-P5-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D4-010-P10-1",
+        "passengerB": "C-D6-002-P2-1",
+        "type": "family"
+      },
+      {
+        "passengerA": "C-D7-007-P7-1",
+        "passengerB": "C-D8-009-P9-1",
+        "type": "family"
+      }
+    ],
+    "childAgeThreshold": 12
+  },
+  "options": {
+    "requireStepFreeForMobility": true,
+    "maxSearchPasses": 80,
+    "evaluationBudget": 1500000,
+    "exactNodeBudget": 200000,
+    "computeRoutes": true,
+    "optimizeStability": true,
+    "stabilityWeight": 1000000,
+    "balanceWeight": 2
+  }
+}
